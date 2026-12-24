@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎆 {{NOME}} te deseja um Feliz Ano Novo! — FelizCard</title>
+  <meta name="description" content="Alguém especial te enviou um cartão de Ano Novo personalizado!">
+
+  <!-- OG Tags para WhatsApp -->
+  <meta property="og:title" content="🎆 Você recebeu um cartão de Ano Novo!">
+  <meta property="og:description" content="Alguém especial preparou um cartão de Ano Novo para você! Abra e veja">
+  <meta property="og:image" content="img/og-anonovo.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body class="anonovo-bg" data-cardtype="Ano Novo">
+
+  <!-- Canvas de fundo para fogos de artifício -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- AD SLOT TOPO -->
+  <div class="ad-slot ad-slot-top" id="ad-top"></div>
+
+  <div class="card-page">
+    <!-- Cartão -->
+    <div class="card-container">
+      <div class="card-emoji">🎆</div>
+      <div class="card-label">Feliz Ano Novo</div>
+      <p class="card-from"><span id="card-name">Alguém especial</span> te deseja um</p>
+      <h1 class="card-title-big">Feliz Ano Novo! 🥂</h1>
+
+      <!-- Countdown Timer -->
+      <div class="countdown-wrap" id="countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-d">00</span>
+          <span class="countdown-label">Dias</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-h">00</span>
+          <span class="countdown-label">Horas</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-m">00</span>
+          <span class="countdown-label">Min</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-s">00</span>
+          <span class="countdown-label">Seg</span>
+        </div>
+      </div>
+
+      <p class="card-message">
+        Que 2027 seja um ano repleto de conquistas, saúde e momentos inesquecíveis!
+        Que cada dia traga novas oportunidades e muita felicidade! ✨
+      </p>
+      <a href="#create-section" class="card-cta">Criar meu cartão 🎆</a>
+      <p class="card-footer">✨ Crie o seu também!</p>
+    </div>
+
+    <!-- Criar cartão -->
+    <div class="create-section" id="create-section">
+      <h2>✨ Crie seu cartão e compartilhe</h2>
+      <div class="input-group">
+        <input type="text" id="name-input" placeholder="Digite seu nome" maxlength="30" autocomplete="off">
+        <button onclick="generateLink()">Criar 🎆</button>
+      </div>
+      <div class="share-box" id="share-box">
+        <p class="share-title">Pronto! Envie agora:</p>
+        <input type="text" class="share-link" id="share-link" readonly>
+        <div class="share-buttons">
+          <a class="btn-whatsapp" id="btn-whatsapp" href="#" target="_blank">Enviar pelo WhatsApp 💬</a>
+          <button class="btn-copy" id="btn-copy" onclick="copyLink()">Copiar link 📋</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AD SLOT RODAPÉ -->
+  <div class="ad-slot ad-slot-bottom" id="ad-bottom"></div>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initFireworks();
+      initCountdown();
+    });
+  </script>
+</body>
+</html>
