@@ -9,7 +9,7 @@ function getParam(key) {
 }
 
 function capitalize(str) {
-  return str.replace(/\b\w/g, c => c.toUpperCase());
+  return str.replace(/(^|\s)(\S)/g, (m, espaco, letra) => espaco + letra.toUpperCase());
 }
 
 // ---- INICIALIZAÇÃO DO CARTÃO ----
@@ -24,9 +24,8 @@ function initCard() {
     nameEl.textContent = name;
     // Título da aba — "Wellington te deseja um Feliz Natal!"
     document.title = document.title.replace('{{NOME}}', name);
-    // Esconde a seção de criar cartão quando é link compartilhado
-    const createSection = document.getElementById('create-section');
-    if (createSection) createSection.style.display = 'none';
+    // A seção de criar cartão continua visível no link compartilhado,
+    // para quem recebeu poder criar e enviar o próprio cartão
   } else {
     nameEl.textContent = 'Você';
     document.title = document.title.replace('{{NOME}} te deseja um ', '');
