@@ -19,18 +19,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6002723353465495" crossorigin="anonymous"></script>
 
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TY8XHH40T0"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'G-TY8XHH40T0', {
+      // não envia o nome (?n=) para o Analytics
+      page_location: location.origin + location.pathname,
+      page_referrer: document.referrer.split('?')[0],
+      page_title: location.pathname
+    });
   </script>
 </head>
 <body class="natal-bg" data-cardtype="Natal">
@@ -52,6 +57,7 @@
       </p>
       <a href="#create-section" class="card-cta">Criar meu cartão 🎅</a>
       <p class="card-footer">✨ Crie o seu também!</p>
+      <p class="site-links"><a href="sobre.html">Sobre</a> · <a href="privacidade.html">Privacidade</a></p>
     </div>
 
 

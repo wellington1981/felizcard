@@ -690,3 +690,11 @@ body {
 /* Nomes longos sem espaço não estouram a tela */
 #card-name { display: block; max-width: 100%; overflow-wrap: anywhere; }
 .card-container { max-width: 100%; min-width: 0; }
+
+/* Links de rodapé e páginas de texto */
+.site-links { margin-top: 16px; font-size: .85rem; color: rgba(255,255,255,.6); text-align: center; }
+.site-links a, .text-page a { color: #fff; text-decoration: underline; }
+.text-page { max-width: 680px; margin: 0 auto; text-align: left; line-height: 1.7; color: rgba(255,255,255,.85); overflow-wrap: anywhere; }
+.text-page h1 { font-family: 'Rubik', sans-serif; margin-bottom: 16px; }
+.text-page h2 { font-size: 1.15rem; margin: 24px 0 8px; color: #fff; }
+.text-page p { margin-bottom: 12px; }
