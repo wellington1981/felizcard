@@ -96,7 +96,8 @@
       </a>
     </div>
 
-    <p class="home-footer">FelizCard &copy; 2026 — Feito com ❤️</p>
+    <p class="home-footer">FelizCard &copy; <span id="ano-rodape">2026</span> — Feito com ❤️</p>
+    <script>document.getElementById('ano-rodape').textContent = new Date().getFullYear();</script>
     <p class="site-links"><a href="sobre.html">Sobre</a> · <a href="privacidade.html">Privacidade</a></p>
   </div>
 
