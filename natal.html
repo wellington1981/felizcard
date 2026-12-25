@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/style.css?v=8">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6002723353465495" crossorigin="anonymous"></script>
@@ -83,8 +83,53 @@
   </div>
 
 
+  <!-- Conteúdo: mensagens prontas, dicas e perguntas -->
+  <section class="ideias">
+    <h2>Mensagens de Natal para copiar e enviar</h2>
+    <p>Nem sempre a frase certa aparece na hora. Escolha uma abaixo, toque em Copiar e cole na conversa junto com o seu cartão. Vale mudar um nome ou uma lembrança para deixar com a sua cara.</p>
+    <h3>Para a família</h3>
+    <div class="frase"><p>Que a nossa mesa continue cheia de conversa, risada e gente que se quer bem. Feliz Natal, família!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Neste Natal, meu maior presente é poder chamar vocês de meus. Amo cada um.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Mesmo de longe, estou aí no abraço, na oração e na saudade. Um Natal de muita paz para vocês.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Obrigado por cuidarem de mim o ano inteiro. Que hoje seja a vez de vocês descansarem e sorrirem.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para amigos</h3>
+    <div class="frase"><p>Amigo de verdade é presente que não precisa de embrulho. Feliz Natal!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Que sobre rabanada, falte preocupação e a gente arrume um dia para se ver logo.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Este ano foi puxado, mas ficou mais leve com você por perto. Boas festas!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para colegas e clientes</h3>
+    <div class="frase"><p>Agradeço a parceria neste ano. Desejo um Natal tranquilo para você e para os seus.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Que o descanso das festas renove as forças para os projetos que vêm aí. Feliz Natal!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Obrigado pela confiança. Um Natal de saúde e alegria para toda a sua família.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para quem você ama</h3>
+    <div class="frase"><p>Entre todas as luzes deste Natal, a que eu mais gosto é a do seu olhar.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Quero muitos Natais ao seu lado, com a casa bagunçada e o coração em paz. Te amo.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h2>Como escrever uma mensagem que a pessoa vai guardar</h2>
+    <p>Cite algo que só vocês dois sabem: uma viagem, um aperto que passaram juntos, uma piada antiga. Um detalhe verdadeiro vale mais do que um texto longo.</p>
+    <p>Para quem perdeu alguém este ano, prefira palavras de companhia em vez de exigir alegria. Um “estou pensando em você e estou por perto” costuma acolher melhor.</p>
+    <p>Em mensagens de trabalho, seja breve e cordial, e evite assuntos religiosos ou íntimos se não conhece bem a pessoa.</p>
+    <h2>Perguntas frequentes</h2>
+    <h3>O cartão é pago?</h3>
+    <p>Não. Criar, abrir e enviar um cartão é de graça e não pede cadastro.</p>
+    <h3>Quem recebe precisa instalar alguma coisa?</h3>
+    <p>Não. O cartão abre no próprio navegador do celular ou do computador, a partir do link.</p>
+    <h3>Posso enviar o cartão depois do dia 25?</h3>
+    <p>Pode. O link continua abrindo, e muita gente responde às felicitações nos dias seguintes.</p>
+  </section>
+  <script>
+    // Copia a mensagem escolhida
+    document.querySelectorAll('.copiar-frase').forEach(botao => {
+      botao.addEventListener('click', () => {
+        const texto = botao.previousElementSibling.textContent;
+        navigator.clipboard.writeText(texto).then(() => {
+          botao.textContent = 'Copiado! ✓';
+          setTimeout(() => botao.textContent = 'Copiar', 2000);
+        }).catch(() => botao.textContent = 'Segure o texto para copiar');
+      });
+    });
+  </script>
+
   <script src="js/app.js?v=3"></script>
   <script>document.addEventListener('DOMContentLoaded', initSnow);</script>
-  <script src="js/festa.js?v=2"></script>
+  <script src="js/festa.js?v=3"></script>
 </body>
 </html>

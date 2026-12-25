@@ -144,7 +144,7 @@
   // O navegador só libera o som depois de um toque na tela
   function primeiroToque(e) {
     // Não toca quando a pessoa está saindo da página ou enviando pelo WhatsApp
-    if (e.target.closest('a[href="index.html"], #btn-whatsapp, .site-links')) return;
+    if (e.target.closest('a[href="index.html"], #btn-whatsapp, .site-links, .ideias')) return;
     document.removeEventListener('click', primeiroToque);
     ligar();
   }

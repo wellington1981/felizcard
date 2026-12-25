@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/style.css?v=8">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6002723353465495" crossorigin="anonymous"></script>
@@ -104,6 +104,51 @@
   </div>
 
 
+  <!-- Conteúdo: mensagens prontas, dicas e perguntas -->
+  <section class="ideias">
+    <h2>Mensagens de Ano Novo para copiar e enviar</h2>
+    <p>Separe uma frase para cada pessoa ou grupo. Toque em Copiar, cole na conversa e envie junto com o seu cartão.</p>
+    <h3>Para a família</h3>
+    <div class="frase"><p>Que o ano novo encontre a nossa família com saúde, mesa farta e vontade de estar junta.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Começo o ano agradecendo por ter vocês. Que não falte abraço nos próximos doze meses.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Aos meus: menos pressa, mais almoço de domingo. Feliz Ano Novo!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para amigos</h3>
+    <div class="frase"><p>Que este ano a gente saia do “vamos marcar” e marque de verdade.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Desejo boas notícias, boletos pagos e histórias para contar. Feliz Ano Novo!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Você esteve comigo nos dias difíceis. Quero estar com você nos melhores que vêm aí.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para colegas e clientes</h3>
+    <div class="frase"><p>Obrigado pela parceria. Que o novo ano traga crescimento e boas conquistas para todos nós.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Desejo um ano de trabalho com propósito, saúde e tempo para viver fora dele.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Seguimos juntos no próximo ano. Muito sucesso para você!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Curtas para grupos</h3>
+    <div class="frase"><p>Feliz Ano Novo, pessoal! Que venha leve.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Saúde, paz e coragem para todo mundo do grupo!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Que o ano novo seja gentil com cada um de nós.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h2>Ideias para começar o ano bem</h2>
+    <p>Antes de fazer uma lista de metas, anote três coisas que deram certo no ano que passou. Isso ajuda a repetir o que funciona.</p>
+    <p>Escolha poucos objetivos e escreva o primeiro passo de cada um, com data. “Guardar um valor no dia do pagamento” é mais fácil de cumprir do que “economizar mais”.</p>
+    <p>Aproveite a virada para retomar um contato parado. Uma mensagem simples costuma ser bem recebida.</p>
+    <h2>Perguntas frequentes</h2>
+    <h3>O cartão é pago?</h3>
+    <p>Não. Criar, abrir e enviar um cartão é de graça e não pede cadastro.</p>
+    <h3>Quem recebe precisa instalar alguma coisa?</h3>
+    <p>Não. O cartão abre no próprio navegador do celular ou do computador, a partir do link.</p>
+    <h3>Quando é melhor enviar?</h3>
+    <p>Na tarde ou no começo da noite do dia 31 as mensagens chegam antes do congestionamento da meia-noite. No dia 1º também é bem-vindo.</p>
+  </section>
+  <script>
+    // Copia a mensagem escolhida
+    document.querySelectorAll('.copiar-frase').forEach(botao => {
+      botao.addEventListener('click', () => {
+        const texto = botao.previousElementSibling.textContent;
+        navigator.clipboard.writeText(texto).then(() => {
+          botao.textContent = 'Copiado! ✓';
+          setTimeout(() => botao.textContent = 'Copiar', 2000);
+        }).catch(() => botao.textContent = 'Segure o texto para copiar');
+      });
+    });
+  </script>
+
   <script src="js/app.js?v=4"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -111,6 +156,6 @@
       initCountdown();
     });
   </script>
-  <script src="js/festa.js?v=2"></script>
+  <script src="js/festa.js?v=3"></script>
 </body>
 </html>

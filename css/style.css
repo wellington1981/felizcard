@@ -706,3 +706,14 @@ body {
 /* Enfeites passando na tela e botão de música */
 .enfeite { position: fixed; top: 0; left: 0; z-index: 5; pointer-events: none; opacity: .85; will-change: transform; }
 .som-botao { position: fixed; top: 14px; right: 14px; z-index: 30; padding: 10px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(0,0,0,.45); color: #fff; font: 700 .85rem 'Nunito Sans', sans-serif; cursor: pointer; }
+
+/* Mensagens prontas e textos */
+.ideias { position: relative; z-index: 10; max-width: 640px; margin: 32px auto; padding: 24px 20px; border-radius: 20px; background: rgba(10,12,28,.92); color: rgba(255,255,255,.88); text-align: left; line-height: 1.65; width: calc(100% - 24px); box-sizing: border-box; }
+.ideias h2 { font-family: 'Rubik', sans-serif; font-size: 1.25rem; color: #fff; margin: 24px 0 10px; }
+.ideias h2:first-child { margin-top: 0; }
+.ideias h3 { font-size: 1rem; color: #fff; margin: 18px 0 8px; }
+.ideias p { margin-bottom: 10px; }
+.ideias a { color: #fff; text-decoration: underline; }
+.frase { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 12px; margin-bottom: 8px; border-radius: 12px; background: rgba(255,255,255,.07); }
+.frase p { margin: 0; user-select: text; }
+.copiar-frase { flex-shrink: 0; max-width: 110px; padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; font-weight: 700; cursor: pointer; }

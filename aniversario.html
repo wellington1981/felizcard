@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/style.css?v=8">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6002723353465495" crossorigin="anonymous"></script>
@@ -83,8 +83,52 @@
   </div>
 
 
+  <!-- Conteúdo: mensagens prontas, dicas e perguntas -->
+  <section class="ideias">
+    <h2>Mensagens de aniversário para copiar e enviar</h2>
+    <p>Escolha pelo tipo de relação, toque em Copiar e cole na conversa. Depois é só enviar o cartão com o seu nome.</p>
+    <h3>Para a família</h3>
+    <div class="frase"><p>Parabéns! Ver você crescer e conquistar o que é seu é uma das minhas alegrias.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Feliz aniversário! Que a vida te devolva em dobro o cuidado que você dá.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Hoje a casa comemora você. Te amo muito.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para amigos</h3>
+    <div class="frase"><p>Mais um ano aguentando as minhas histórias. Você merece bolo em dobro. Parabéns!</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Que a idade nova venha com saúde, dinheiro no bolso e pouca dor nas costas.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Feliz aniversário! Sorte a minha ter esbarrado em você por essa vida.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para colegas de trabalho</h3>
+    <div class="frase"><p>Parabéns! Que o novo ciclo traga saúde e muitas realizações.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Feliz aniversário! É muito bom trabalhar com alguém como você.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Desejo um dia leve e um ano cheio de boas notícias.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h3>Para quem você ama</h3>
+    <div class="frase"><p>Meu dia preferido do calendário é o que trouxe você ao mundo. Parabéns, amor.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <div class="frase"><p>Quero estar do seu lado em todos os próximos aniversários. Te amo.</p><button type="button" class="copiar-frase">Copiar</button></div>
+    <h2>Como deixar o parabéns especial</h2>
+    <p>Diga uma qualidade da pessoa e conte um momento em que ela apareceu. Fica muito mais pessoal do que só desejar felicidades.</p>
+    <p>Se lembrou atrasado, seja sincero: “cheguei depois, mas o carinho é o mesmo” resolve sem desculpas longas.</p>
+    <p>Em grupos grandes, uma frase curta evita que a conversa fique pesada; guarde o texto maior para o privado.</p>
+    <h2>Perguntas frequentes</h2>
+    <h3>O cartão é pago?</h3>
+    <p>Não. Criar, abrir e enviar um cartão é de graça e não pede cadastro.</p>
+    <h3>Quem recebe precisa instalar alguma coisa?</h3>
+    <p>Não. O cartão abre no próprio navegador do celular ou do computador, a partir do link.</p>
+    <h3>Posso usar o mesmo link para várias pessoas?</h3>
+    <p>Pode. O link leva o seu nome, então serve para qualquer aniversariante.</p>
+  </section>
+  <script>
+    // Copia a mensagem escolhida
+    document.querySelectorAll('.copiar-frase').forEach(botao => {
+      botao.addEventListener('click', () => {
+        const texto = botao.previousElementSibling.textContent;
+        navigator.clipboard.writeText(texto).then(() => {
+          botao.textContent = 'Copiado! ✓';
+          setTimeout(() => botao.textContent = 'Copiar', 2000);
+        }).catch(() => botao.textContent = 'Segure o texto para copiar');
+      });
+    });
+  </script>
+
   <script src="js/app.js?v=3"></script>
   <script>document.addEventListener('DOMContentLoaded', initBirthdayBg);</script>
-  <script src="js/festa.js?v=2"></script>
+  <script src="js/festa.js?v=3"></script>
 </body>
 </html>
