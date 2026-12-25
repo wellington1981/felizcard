@@ -686,3 +686,7 @@ body {
     font-size: 1.5rem;
   }
 }
+
+/* Nomes longos sem espaço não estouram a tela */
+#card-name { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+.card-container { max-width: 100%; min-width: 0; }

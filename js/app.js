@@ -20,14 +20,14 @@ function initCard() {
   if (!nameEl) return;
 
   if (raw) {
-    const name = capitalize(decodeURIComponent(raw).trim());
+    const name = capitalize(raw.trim());
     nameEl.textContent = name;
     // Título da aba — "Wellington te deseja um Feliz Natal!"
     document.title = document.title.replace('{{NOME}}', name);
     // A seção de criar cartão continua visível no link compartilhado,
     // para quem recebeu poder criar e enviar o próprio cartão
   } else {
-    nameEl.textContent = 'Você';
+    nameEl.textContent = 'Alguém especial';
     document.title = document.title.replace('{{NOME}} te deseja um ', '');
   }
 }
@@ -74,12 +74,12 @@ function generateLink() {
   };
 
   const textos = {
-    'Natal': `${E.tree}${E.gift} *${name}* te enviou um presente de Natal!\n\n${E.point} Abra seu cartao personalizado:\n${link}\n\n${E.heart} _Crie o seu tambem e envie para quem voce ama!_`,
-    'Ano Novo': `${E.rocket}${E.champ} *${name}* te enviou uma mensagem de Ano Novo!\n\n${E.point} Abra seu cartao personalizado:\n${link}\n\n${E.heart} _Crie o seu tambem e envie para quem voce ama!_`,
-    'Aniversário': `${E.cake}${E.balloon} *${name}* te enviou um cartao de aniversario!\n\n${E.point} Abra seu cartao personalizado:\n${link}\n\n${E.heart} _Crie o seu tambem e envie para quem voce ama!_`
+    'Natal': `${E.tree}${E.gift} *${name}* te enviou um presente de Natal!\n\n${E.point} Abra seu cartão personalizado:\n${link}\n\n${E.heart} _Crie o seu também e envie para quem você ama!_`,
+    'Ano Novo': `${E.rocket}${E.champ} *${name}* te enviou uma mensagem de Ano Novo!\n\n${E.point} Abra seu cartão personalizado:\n${link}\n\n${E.heart} _Crie o seu também e envie para quem você ama!_`,
+    'Aniversário': `${E.cake}${E.balloon} *${name}* te enviou um cartão de aniversário!\n\n${E.point} Abra seu cartão personalizado:\n${link}\n\n${E.heart} _Crie o seu também e envie para quem você ama!_`
   };
 
-  const msg = textos[tipo] || `${E.party}${E.spark} *${name}* te enviou algo especial!\n\n${E.point} Abra seu cartao personalizado:\n${link}\n\n${E.heart} _Crie o seu tambem e envie para quem voce ama!_`;
+  const msg = textos[tipo] || `${E.party}${E.spark} *${name}* te enviou algo especial!\n\n${E.point} Abra seu cartão personalizado:\n${link}\n\n${E.heart} _Crie o seu também e envie para quem você ama!_`;
   const whatsUrl = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(msg);
   whatsappBtn.href = whatsUrl;
 
