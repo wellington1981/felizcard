@@ -363,7 +363,13 @@ function initCountdown() {
   const wrap = document.getElementById('countdown');
   if (!wrap) return;
 
-  const target = new Date('2027-01-01T00:00:00-03:00').getTime();
+  // Ano automático: em janeiro comemora o ano atual; de fevereiro em diante, conta para o próximo
+  const hoje = new Date();
+  const ano = hoje.getMonth() === 0 ? hoje.getFullYear() : hoje.getFullYear() + 1;
+  const anoEl = document.getElementById('ano-novo');
+  if (anoEl) anoEl.textContent = ano;
+
+  const target = new Date(ano + '-01-01T00:00:00-03:00').getTime();
 
   function update() {
     const now = Date.now();
